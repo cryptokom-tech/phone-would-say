@@ -21,6 +21,8 @@ def main() -> None:
     assert 1 <= len(written) <= 200, "entry must be 1-200 characters"
     assert written.strip(), "entry must not be whitespace only"
     assert "\n" not in written, "entry must be one line"
+    assert written == written.strip(), "entry must not start or end with space"
+    assert not written.endswith("\n"), "entry must not end with a newline"
 
 
 if __name__ == "__main__":
