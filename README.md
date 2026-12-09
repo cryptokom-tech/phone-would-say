@@ -1,7 +1,8 @@
 # The Funniest Thing Your Phone Would Say
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
-[![make.fun entry](https://img.shields.io/badge/entry-one--line%20joke-green)](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![make.fun · u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/cryptokom-tech/phone-would-say/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/cryptokom-tech/phone-would-say/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
 Entry for the [make.fun bounty "The Funniest Thing Your Phone Would Say"](https://make.fun/c/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) — the funniest line a phone could say if it could talk, in the phone's own voice, one line long.
 
